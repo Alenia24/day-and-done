@@ -4,6 +4,8 @@ config();
 
 const app = express();
 
+import "./config/database.js";
+
 const PORT = 3000;
 
 app.get("/", (req, res) => {
